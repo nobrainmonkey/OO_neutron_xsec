@@ -1,0 +1,99 @@
+#C5.2.3         20260717    213715
+#_______________File generated:             2026-07-17,21:37:15
+#_________________by program x4toc5:        2023-09-08, author:V.Zerkin@iaea.org, IAEA-NDS, 2010-2023
+#_______________Data source:
+#_________________EXFOR file:               2026-07-17
+#_________________EXFOR dictionaries:       2025-12-18 NRDC, V.McLane(NNDC), O.Schwerer(IAEA), N.Otsuka(IAEA)
+#_________________X4TOC4:MF/MT dictionary:  2021-04-26 D.Cullen(IAEA), A.Trkov(IAEA), V.Zerkin(IAEA), Empire-team
+#_________________X4SF:MF/MT/LR dictionary: 2021-04-25 V.Pronyaev(IAEA,IPPE)
+#_________________Archive of monitors CS:   2022-08-31 K.Zolotarev(IPPE), V.Zerkin(IAEA)
+#_________________Reference cross sections: 2020-10-02 IAEA-CRP:Neutron Data Standards, IRDFF:Int.Reactor Dosimetry & Fusion File
+#_________________Decay-data/ENSDF-LARA:    2025-04-02 NSDD, M.Verpelli(IAEA)
+#_________________Nuclear levels/RIPL:      2015-08-29 IAEA Reference Input Parameter Library
+#_______________Copyright: x4toc5 (c) 2010-2023, International Atomic Energy Agency (IAEA)
+#_______________License: 
+#_________________Creative Commons - Attribution 4.0 International (CC BY 4.0)
+#DATASET        M0368002   20170330
+#SUBENT         M0368002   20170330
+#ENTRY          M0368      20170330
+#TITLE          Photoneutron cross sections for oxygen from 24 -  133
+#+               MeV.
+#AUTHORS        P.Carlos,H.Beil,R.Bergere,B.L.Berman,A.Lepretre,
+#+               A.Veyssiere
+#AUTHOR1        P.Carlos+
+#YEAR           1982
+#X4REF1         J,NP/A,378,317,1982
+#REFERENCE1     Jour: Nuclear Physics, Section A, Vol.378, p.317 (1982)
+#DATE           20170330
+#INSTITUTE      2FR SAC
+#METHOD         EXTB
+#REACTION       8-O-16(G,X)0-NN-1,UNW,SIG
+#C4Reaction     (G,X)UNW,SIG
+#ReactionType   CS
+#MF             3
+#MT             0
+#PROJ           0
+#TARG           8016             
+#TARGET         8016            [ ]             8-O-16          [ ] 
+#REAC1          G,X
+#PRODUCT        0-NN-1
+#C4ReaCode      (G,X)UNW,SIG
+#Quantity       Unweighted production cross section
+#DataUnits0     B
+#DataUnits      ?
+#D4REAC         R0#
+#ReaCombi       a
+#C4FOUND        -1 
+#C4BEGIN        [    0  8016   3   0   ]
+#DATA-HDR       DATA
+#VarFamily      [0 2        ]
+#xVariables     1
+#+              Y = Y(X1)
+#ReacRatio      false
+#vReacs         1
+#C5EXT1         132         (4F9.0)     dSys,dStat,dOther,dTot //Absolute fully correlated, uncerrelated, partially correlated and total uncertainties
+#C5EXT2         168         (5F9.0)     dSys,dStat,dOther,dTot,dData //Relative uncertainties (dData/Data) in per-cents
+#C5DATA         35
+#C.M.Flag       0000                                                                            
+#Headers                     EN      dEN     Data    dData                                    
+#Units                       EV       EV        B        B                                    
+#Proj Targ M MF MT PXC   Energy  dEnergy     Data   dData Cos/LO/ZP dCos/LO/AP LVL/HL dLVL/HL I78 Refer (YY)              EntrySubP  dSys     dStat   dOther    dTot     dSys%    dStat%  dOther%   dTot%   dData%  
+#---><---->o<-><-->ooo<-------><-------><-------><-------><-------><-------><-------><-------><-><-----------------------><---><->o<-------><-------><-------><-------><-------><-------><-------><-------><------->
+    0  8016   3   0       2.4E72400000.0   0.0078   2.0E-4                                       P.Carlos,            (82)M0368  2                               2.0E-4                            2.56     2.56
+    0  8016   3   0       2.7E72700000.0   0.0044   1.5E-4                                       P.Carlos,            (82)M0368  2                               1.5E-4                            3.41     3.41
+    0  8016   3   0       3.0E73000000.0    0.003   1.0E-4                                       P.Carlos,            (82)M0368  2                               1.0E-4                            3.33     3.33
+    0  8016   3   0       3.3E73300000.0   0.0022   1.5E-4                                       P.Carlos,            (82)M0368  2                               1.5E-4                            6.82     6.82
+    0  8016   3   0       3.4E73400000.0    0.002   1.0E-4                                       P.Carlos,            (82)M0368  2                               1.0E-4                            5        5
+    0  8016   3   0       3.6E73600000.0   0.0022   1.5E-4                                       P.Carlos,            (82)M0368  2                               1.5E-4                            6.82     6.82
+    0  8016   3   0       3.7E73700000.0   0.0018   1.5E-4                                       P.Carlos,            (82)M0368  2                               1.5E-4                            8.33     8.33
+    0  8016   3   0       3.9E73900000.0   0.0017   1.5E-4                                       P.Carlos,            (82)M0368  2                               1.5E-4                            8.82     8.82
+    0  8016   3   0       4.1E74100000.0   0.0019   1.5E-4                                       P.Carlos,            (82)M0368  2                               1.5E-4                            7.89     7.89
+    0  8016   3   0       4.4E74400000.0   0.0016   1.5E-4                                       P.Carlos,            (82)M0368  2                               1.5E-4                            9.38     9.38
+    0  8016   3   0       4.5E74500000.0   0.0018   1.5E-4                                       P.Carlos,            (82)M0368  2                               1.5E-4                            8.33     8.33
+    0  8016   3   0       4.7E74700000.0   0.0015   1.5E-4                                       P.Carlos,            (82)M0368  2                               1.5E-4                            10       10
+    0  8016   3   0       5.1E75100000.0   0.0012   1.5E-4                                       P.Carlos,            (82)M0368  2                               1.5E-4                            12.5     12.5
+    0  8016   3   0       5.2E75200000.0   0.0011   1.5E-4                                       P.Carlos,            (82)M0368  2                               1.5E-4                            13.6     13.6
+    0  8016   3   0       5.5E75500000.0   0.0012   1.5E-4                                       P.Carlos,            (82)M0368  2                               1.5E-4                            12.5     12.5
+    0  8016   3   0       5.6E75600000.0   0.0012   1.5E-4                                       P.Carlos,            (82)M0368  2                               1.5E-4                            12.5     12.5
+    0  8016   3   0       6.0E76000000.0   0.0012   1.5E-4                                       P.Carlos,            (82)M0368  2                               1.5E-4                            12.5     12.5
+    0  8016   3   0       6.1E76100000.0   0.0014   1.5E-4                                       P.Carlos,            (82)M0368  2                               1.5E-4                            10.7     10.7
+    0  8016   3   0       6.4E76400000.0    0.001   1.5E-4                                       P.Carlos,            (82)M0368  2                               1.5E-4                            15       15
+    0  8016   3   0       6.8E76800000.0   0.0012   1.5E-4                                       P.Carlos,            (82)M0368  2                               1.5E-4                            12.5     12.5
+    0  8016   3   0       7.0E77000000.0   0.0012   2.0E-4                                       P.Carlos,            (82)M0368  2                               2.0E-4                            16.7     16.7
+    0  8016   3   0       7.2E77200000.0   8.0E-4   2.0E-4                                       P.Carlos,            (82)M0368  2                               2.0E-4                            25       25
+    0  8016   3   0       7.7E77700000.0   8.0E-4   2.0E-4                                       P.Carlos,            (82)M0368  2                               2.0E-4                            25       25
+    0  8016   3   0       7.9E77900000.0   6.0E-4   2.0E-4                                       P.Carlos,            (82)M0368  2                               2.0E-4                            33.3     33.3
+    0  8016   3   0       8.0E78000000.0   9.0E-4   2.0E-4                                       P.Carlos,            (82)M0368  2                               2.0E-4                            22.2     22.2
+    0  8016   3   0       8.4E78400000.0   8.0E-4   2.0E-4                                       P.Carlos,            (82)M0368  2                               2.0E-4                            25       25
+    0  8016   3   0       8.5E78500000.0   8.0E-4   2.0E-4                                       P.Carlos,            (82)M0368  2                               2.0E-4                            25       25
+    0  8016   3   0       8.9E78900000.0   0.0012   2.0E-4                                       P.Carlos,            (82)M0368  2                               2.0E-4                            16.7     16.7
+    0  8016   3   0       9.5E79500000.0   5.0E-4   2.0E-4                                       P.Carlos,            (82)M0368  2                               2.0E-4                            40       40
+    0  8016   3   0       1.0E8    1.0E7   4.0E-4   2.0E-4                                       P.Carlos,            (82)M0368  2                               2.0E-4                            50       50
+    0  8016   3   0      1.02E8   1.02E7   5.0E-4   2.0E-4                                       P.Carlos,            (82)M0368  2                               2.0E-4                            40       40
+    0  8016   3   0       1.1E8    1.1E7   9.0E-4   2.0E-4                                       P.Carlos,            (82)M0368  2                               2.0E-4                            22.2     22.2
+    0  8016   3   0      1.21E8   1.21E7   4.0E-4   2.0E-4                                       P.Carlos,            (82)M0368  2                               2.0E-4                            50       50
+    0  8016   3   0      1.27E8   1.27E7   4.0E-4   2.0E-4                                       P.Carlos,            (82)M0368  2                               2.0E-4                            50       50
+    0  8016   3   0      1.33E8   1.33E7   5.0E-4   2.0E-4                                       P.Carlos,            (82)M0368  2                               2.0E-4                            40       40
+#/C5DATA        0
+#/DATASET       M0368002 
+#/C5.2.3        1               1               1               0               35              

@@ -1,0 +1,79 @@
+#C5.2.3         20260717    213712
+#_______________File generated:             2026-07-17,21:37:12
+#_________________by program x4toc5:        2023-09-08, author:V.Zerkin@iaea.org, IAEA-NDS, 2010-2023
+#_______________Data source:
+#_________________EXFOR file:               2026-07-17
+#_________________EXFOR dictionaries:       2025-12-18 NRDC, V.McLane(NNDC), O.Schwerer(IAEA), N.Otsuka(IAEA)
+#_________________X4TOC4:MF/MT dictionary:  2021-04-26 D.Cullen(IAEA), A.Trkov(IAEA), V.Zerkin(IAEA), Empire-team
+#_________________X4SF:MF/MT/LR dictionary: 2021-04-25 V.Pronyaev(IAEA,IPPE)
+#_________________Archive of monitors CS:   2022-08-31 K.Zolotarev(IPPE), V.Zerkin(IAEA)
+#_________________Reference cross sections: 2020-10-02 IAEA-CRP:Neutron Data Standards, IRDFF:Int.Reactor Dosimetry & Fusion File
+#_________________Decay-data/ENSDF-LARA:    2025-04-02 NSDD, M.Verpelli(IAEA)
+#_________________Nuclear levels/RIPL:      2015-08-29 IAEA Reference Input Parameter Library
+#_______________Copyright: x4toc5 (c) 2010-2023, International Atomic Energy Agency (IAEA)
+#_______________License: 
+#_________________Creative Commons - Attribution 4.0 International (CC BY 4.0)
+#DATASET        L0039004   970129
+#SUBENT         L0039004   970129
+#ENTRY          L0039      970129
+#TITLE          A study of the photoneutron contribution to the giant
+#+              dipole resonance of s-d shell nuclei.
+#AUTHORS        A.VEYSSIERE,H.BEIL,R.BERGERE,P.CARLOS,A.LEPRETRE,
+#+              A.DE MINIAC
+#AUTHOR1        A.Veyssiere+
+#YEAR           1974
+#X4REF1         J,NP/A,227,513,74
+#REFERENCE1     Jour: Nuclear Physics, Section A, Vol.227, p.513 (1974)
+#DATE           19970129
+#INSTITUTE      2FR SAC
+#METHOD         EXTB,RINGR,ACTIV
+#REACTION       8-O-16(G,N+P)7-N-14,,SIG
+#C4Reaction     (G,N+P),SIG
+#ReactionType   CS
+#MF             3
+#MT             28
+#PROJ           0
+#TARG           8016             
+#TARGET         8016            [ ]             8-O-16          [ ] 
+#REAC1          G,N+P
+#PRODUCT        7-N-14
+#C4ReaCode      (G,N+P),SIG
+#Quantity       Cross section
+#DataUnits0     B
+#DataUnits      ?
+#D4REAC         R0#
+#ReaCombi       a
+#C4FOUND        1 
+#C4BEGIN        [    0  8016   3  28   ]
+#DATA-HDR       DATA
+#VarFamily      [0 2        ]
+#xVariables     1
+#+              Y = Y(X1)
+#ReacRatio      false
+#vReacs         1
+#C5EXT1         132         (4F9.0)     dSys,dStat,dOther,dTot //Absolute fully correlated, uncerrelated, partially correlated and total uncertainties
+#C5EXT2         168         (5F9.0)     dSys,dStat,dOther,dTot,dData //Relative uncertainties (dData/Data) in per-cents
+#C5DATA         15
+#C.M.Flag       0000                                                                            
+#Headers                     EN      dEN     Data    dData                                    
+#Units                       EV       EV        B        B                                    
+#Proj Targ M MF MT PXC   Energy  dEnergy     Data   dData Cos/LO/ZP dCos/LO/AP LVL/HL dLVL/HL I78 Refer (YY)              EntrySubP  dSys     dStat   dOther    dTot     dSys%    dStat%  dOther%   dTot%   dData%  
+#---><---->o<-><-->ooo<-------><-------><-------><-------><-------><-------><-------><-------><-><-----------------------><---><->o<-------><-------><-------><-------><-------><-------><-------><-------><------->
+    0  8016   3  28     2.188E7            1.0E-4   5.0E-4                                       A.VEYSSIERE,         (74)L0039  4                               5.0E-4                            500      500
+    0  8016   3  28     2.269E7            4.0E-4   5.0E-4                                       A.VEYSSIERE,         (74)L0039  4                               5.0E-4                            125      125
+    0  8016   3  28     2.513E7            5.0E-4   5.0E-4                                       A.VEYSSIERE,         (74)L0039  4                               5.0E-4                            100      100
+    0  8016   3  28     2.757E7            5.0E-4   5.0E-4                                       A.VEYSSIERE,         (74)L0039  4                               5.0E-4                            100      100
+    0  8016   3  28     2.838E7            4.0E-4   5.0E-4                                       A.VEYSSIERE,         (74)L0039  4                               5.0E-4                            125      125
+    0  8016   3  28     2.919E7            0.0011   5.0E-4                                       A.VEYSSIERE,         (74)L0039  4                               5.0E-4                            45.5     45.5
+    0  8016   3  28     3.001E7            0.0013   5.0E-4                                       A.VEYSSIERE,         (74)L0039  4                               5.0E-4                            38.5     38.5
+    0  8016   3  28     3.082E7            0.0017   5.0E-4                                       A.VEYSSIERE,         (74)L0039  4                               5.0E-4                            29.4     29.4
+    0  8016   3  28     3.163E7            0.0012   4.0E-4                                       A.VEYSSIERE,         (74)L0039  4                               4.0E-4                            33.3     33.3
+    0  8016   3  28     3.245E7            0.0012   4.0E-4                                       A.VEYSSIERE,         (74)L0039  4                               4.0E-4                            33.3     33.3
+    0  8016   3  28     3.326E7            0.0012   4.0E-4                                       A.VEYSSIERE,         (74)L0039  4                               4.0E-4                            33.3     33.3
+    0  8016   3  28     3.407E7            9.0E-4   4.0E-4                                       A.VEYSSIERE,         (74)L0039  4                               4.0E-4                            44.4     44.4
+    0  8016   3  28     3.489E7            7.0E-4   4.0E-4                                       A.VEYSSIERE,         (74)L0039  4                               4.0E-4                            57.1     57.1
+    0  8016   3  28      3.57E7            8.0E-4   4.0E-4                                       A.VEYSSIERE,         (74)L0039  4                               4.0E-4                            50       50
+    0  8016   3  28     3.651E7            0.0013   4.0E-4                                       A.VEYSSIERE,         (74)L0039  4                               4.0E-4                            30.8     30.8
+#/C5DATA        0
+#/DATASET       L0039004 
+#/C5.2.3        1               1               1               0               15              
